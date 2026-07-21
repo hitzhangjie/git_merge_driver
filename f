@@ -6,5 +6,7 @@ line 5
 line 6
 line 7
 line 8
+inserted by branch-b: line 8.1
+inserted by branch-b: line 8.2
 line 9
 line 10
